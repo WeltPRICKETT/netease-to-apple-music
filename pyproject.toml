@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netease-to-apple-music"
+version = "0.1.0"
+description = "Low-token NetEase Cloud Music -> Apple Music playlist migration CLI & Stdio MCP for macOS (Antigravity & Codex ready)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "WeltPRICKETT"}]
+requires-python = ">=3.10"
+keywords = [
+    "apple-music",
+    "netease-cloud-music",
+    "playlist-migration",
+    "macos",
+    "cli",
+    "mcp",
+    "antigravity",
+    "codex",
+    "computer-use",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Environment :: MacOS X",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/WeltPRICKETT/netease-to-apple-music"
+Repository = "https://github.com/WeltPRICKETT/netease-to-apple-music"
+Issues = "https://github.com/WeltPRICKETT/netease-to-apple-music/issues"
+
+[project.scripts]
+ncm2am = "ncm2am.cli:main"
+netease-to-apple-music = "ncm2am.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

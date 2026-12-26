@@ -1,0 +1,6 @@
+interface:
+  display_name: "网易云 → Apple Music 歌单迁移 (ncm2am)"
+  short_description: "低 Token 消耗的 macOS 网易云音乐到 Apple Music 歌单迁移 CLI 与 MCP（支持 Antigravity 与 Codex，原生 AX + 可选 cua-driver）"
+  default_prompt: "先运行 ncm2am doctor 和 ncm2am list-playlists 检查环境并列出我的网易云歌单，再按我的选择执行 dry-run 规划与安全迁移："
+policy:
+  allow_implicit_invocation: true
